@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRANG CHỦ | Moto Studio - Cửa hàng Xe Moto</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/studio.png"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="notification-modal" id="notification-modal">
+        <div class="checkmark-circle"><span class="checkmark"></span></div>
+        <h3 id="notification-title"></h3>
+        <p id="notification-message"></p>
+    </div>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo-info">
+                <img src="images/studio.png" alt="Logo Moto Studio" class="logo">
+                <div class="info">
+                    <h1>『XE MÔ TÔ CAO CẤP』</h1>
+                    <p>Trải nghiệm tốc độ đỉnh cao cùng Moto Studio</p>
+                </div>
+            </div>
+            
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="index.html">Trang Chủ</a></li>
+                    <li class="dropdown">
+                        <a href="javascript:void(0)" class="dropbtn">Sản Phẩm <span class="arrow">▼</span></a>
+                        <ul class="dropdown-content">
+                            <li><a href="#danhSachMoi">Xe Mới Về</a></li>
+                            <li><a href="#danhSachBanChay">Xe Thể Thao</a></li>
+                            <li><a href="#danhSachDeXuat">Xe Phân Khối Lớn</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#lien-he">Liên Hệ</a></li>
+                </ul>
+            </nav>
+
+            <div class="auth-cart">
+                <div class="auth-links">
+                    <a href="dangky.html" class="auth-btn">Đăng Ký</a>
+                    <a href="dangnhap.html" class="auth-btn">Đăng Nhập</a>
+                </div>
+                <a href="cart.html" class="cart-icon">
+                    <img src="images/gio.png" alt="Giỏ hàng">
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="search-bar-container">
+            <div class="container">
+                <div class="search-box"> 
+                    <input type="text" id="product-search" placeholder="Tìm kiếm mẫu xe...">
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="banner-area">
+            <div id="slider-container" class="slider">
+                <img id="main-banner-img" src="images/Tet-01.png" alt="Banner Chính" loading="lazy">
+                <div class="slider-controls">
+                    <button id="prev-btn" class="slider-btn">❮</button>
+                    <button id="next-btn" class="slider-btn">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section">
+            <h2 id="xe-r15">Xe Mới Về</h2>
+            <div class="product-grid" id="danhSachMoi"></div>
+        </section>
+
+        <section class="product-section">
+            <h2 id="xe-the-thao">Xe Thể Thao Bán Chạy</h2>
+            <div class="product-grid" id="danhSachBanChay"></div>
+        </section>
+
+        <section class="product-section">
+            <h2 id="xe-phan-khoi-lon">Xe Phân Khối Lớn Đề Xuất</h2>
+            <div class="product-grid" id="danhSachDeXuat"></div>
+        </section>
+    </main>
+
+    <div id="mini-cart-float" class="mini-cart-float">
+        <div class="mini-cart-header">
+            <span class="cart-title">GIỎ HÀNG CỦA BẠN</span>
+            <button id="close-mini-cart" class="close-btn">X</button>
+        </div>
+        <div id="mini-cart-items-container"></div>
+        <div class="mini-cart-footer">
+            <p>Tổng tiền: <strong id="mini-cart-total">0 VNĐ</strong></p>
+            <a href="cart.html" class="checkout-btn-mini">XEM GIỎ & THANH TOÁN</a>
+        </div>
+    </div>
+
+    <footer class="main-footer" id="lien-he">
+        <div class="footer-container">
+            <div class="footer-column brand-info">
+                <h2 class="footer-logo">MOTO<span>STUDIO</span></h2>
+                <p>Cơ quan chủ quản: Hệ thống Showroom Mô tô Phân khối lớn Việt Nam.</p>
+                <p>Giấy phép số: 1374/GP-BTTTT cấp ngày 11/01/2026.</p>
+            </div>
+
+            <div class="footer-column contact-info">
+                <h3>THÔNG TIN LIÊN HỆ</h3>
+                <p>Hotline: 0987 654 321</p>
+                <p>Email: contact@motostudio.vn</p>
+                <p>Địa chỉ: Quận 1, TP. Hồ Chí Minh</p>
+            </div>
+
+            <div class="footer-column trust-badges">
+                <h3>CHỨNG NHẬN</h3>
+                <img src="images/website.png" alt="Tín nhiệm mạng" style="height: 50px;">
+                <div class="social-icons" style="margin-top: 15px;">
+                    <a href="#" style="color:#b30000; font-size: 20px; margin-right: 10px;"><i class="fab fa-facebook"></i></a>
+                    <a href="#" style="color:#b30000; font-size: 20px;"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright" style="background: #b30000; color: white; text-align: center; padding: 15px 0;">
+            <p>&copy; 2026 Bản quyền thuộc về MOTO STUDIO. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="profile-modal" class="notification-modal" style="display: none; height: auto; padding: 25px; top: 50%; left: 50%; width: 350px; transform: translate(-50%, -50%); flex-direction: column; background: white; color: #333; box-shadow: 0 0 20px rgba(0,0,0,0.5); border: 2px solid #b30000;">
+        <div class="profile-content" style="text-align: center; width: 100%;">
+            <h2 style="color: #b30000; margin-bottom: 15px; font-size: 1.5rem;">👤 TRANG CÁ NHÂN</h2>
+            <img id="profile-avatar-large" src="images/studio.png" style="width: 100px; height: 100px; border-radius: 50%; border: 3px solid #b30000; margin-bottom: 15px; object-fit: cover;">
+            
+            <div style="text-align: left; margin-bottom: 20px; background: #f9f9f9; padding: 10px; border-radius: 8px;">
+                <p style="margin: 5px 0;"><strong>Tên tài khoản:</strong> <span id="profile-username" style="color: #b30000; font-weight: bold;"></span></p>
+                <p style="margin: 5px 0;"><strong>Số dư hiện tại:</strong> <span id="profile-balance" style="color: #27ae60; font-weight: bold;">0 VNĐ</span></p>
+            </div>
+
+            <h4 style="margin-bottom: 10px; color: #333; text-align: left;">💰 Nạp Tiền Nhanh</h4>
+            <input type="number" id="deposit-amount" placeholder="Nhập số tiền..." style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px;">
+            
+            <button onclick="handleDeposit()" style="width: 100%; padding: 12px; background: #b30000; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">XÁC NHẬN NẠP TIỀN</button>
+            <button type="button" onclick="closeProfile()" class="close-modal-btn">Đóng cửa sổ</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script> 
+</body>
+</html>

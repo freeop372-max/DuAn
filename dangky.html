@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Đăng Ký Tài Khoản | XE MÔ TÔ CAO CẤP</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/studio.png">
+
+    <style>
+        /* Đảm bảo nền trang là trắng tinh */
+        .login-register-page {
+            background-color: #ffffff !important; 
+            color: #333 !important;
+        }
+        
+        /* Khung form (Sáng) */
+        .form-container {
+            background-color: #fcfcfc !important; /* Trắng/sáng nhẹ */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important; 
+            border: 1px solid #eee !important;
+        }
+
+        /* Tiêu đề H2: ĐỎ SÁNG/GLOW */
+        .form-container h2 {
+            color: #b30000 !important; /* Màu đỏ của trang chủ */
+            text-shadow: 0 0 8px rgba(231, 76, 60, 0.7) !important; /* Glow đỏ */
+        }
+
+        /* Input fields: Nền trắng, viền nhẹ */
+        .form-group input {
+            background-color: #ffffff !important; 
+            color: #333 !important; 
+            border: 1px solid #ddd !important;
+        }
+        
+        /* Input focus: Viền ĐỎ SÁNG/GLOW */
+        .form-group input:focus {
+            border-color: #e74c3c !important;
+            box-shadow: 0 0 10px rgba(231, 76, 60, 0.6) !important; 
+        }
+        
+        /* Placeholder focus: Chữ đỏ */
+        .form-group input:focus::placeholder {
+            color: #e74c3c !important;
+            opacity: 0.8 !important;
+        }
+
+        /* Nút Submit: Màu ĐỎ CHỦ ĐẠO */
+        .submit-btn {
+            background-color: #e74c3c !important; /* Đỏ chủ đạo */
+            color: white !important;
+            box-shadow: 0 0 15px rgba(231, 76, 60, 0.5) !important; /* Glow nhẹ */
+            border: none !important;
+        }
+
+        .submit-btn:hover {
+            background-color: #c0392b !important; /* Đỏ đậm hơn khi hover */
+            box-shadow: 0 0 20px rgba(231, 76, 60, 0.8) !important;
+        }
+
+        /* Liên kết phụ: Màu ĐỎ */
+        .extra-links {
+             color: #555 !important;
+        }
+        .extra-links a {
+            color: #e74c3c !important; /* Link màu đỏ */
+            text-shadow: 0 0 5px rgba(231, 76, 60, 0.3) !important;
+            font-weight: 600 !important;
+        }
+        
+        /* Checkbox Ghi nhớ: ĐỎ */
+        .remember-me-container input[type="checkbox"]:checked {
+            background-color: #e74c3c !important; 
+            border-color: #e74c3c !important; 
+            box-shadow: 0 0 5px rgba(231, 76, 60, 0.5) !important;
+        }
+        
+        /* Footer (Cần làm sáng để đồng bộ với form) */
+        footer {
+            background-color: #f0f0f0 !important;
+            color: #333 !important;
+        }
+        .copyright {
+            background-color: #e0e0e0 !important;
+            color: #333 !important;
+        }
+
+    </style>
+    </head>
+<body class="login-register-page">
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-info">
+                    <img src="images/studio.png" alt="Moto Studio Logo" class="logo">
+                    <h1>『XE MÔ TÔ CAO CẤP』</h1>
+                    <p>Trải nghiệm tốc độ đỉnh cao cùng Moto Studios</p>
+                </div>
+                <div class="auth-cart">
+                    </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-container">
+            <h2>Đăng Ký Tài Khoản</h2>
+            
+            <form id="register-form" onsubmit="return registerUser()">
+                
+                <div class="form-group">
+                    <label for="username">Tên đăng nhập</label>
+                    <input type="text" id="username" name="username" placeholder="Tên đăng nhập" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Địa chỉ Email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Mật khẩu</label>
+                    <input type="password" id="password" name="password" placeholder="Mật khẩu" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm_password">Xác nhận mật khẩu</label>
+                    <input type="password" id="confirm_password" name="confirm_password" placeholder="Xác nhận Mật khẩu" required>
+                </div>
+                
+                <button type="submit" class="submit-btn">Đăng Ký Ngay</button>
+            </form>
+
+            <div class="extra-links">
+                Bạn đã có tài khoản? <a href="dangnhap.html">Đăng Nhập</a>
+            </div>
+        </div>
+    </main>
+
+    <div id="notification-modal" class="notification-modal">
+        <div class="checkmark-circle">
+            <span class="checkmark"></span>
+        </div>
+        <h3 id="notification-title"></h3>
+        <p id="notification-message"></p>
+    </div>
+
+    <footer>
+        <div class="copyright">
+            &copy; 2025 XE MÔ TÔ CAO CẤP. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

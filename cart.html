@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIỎ HÀNG | Moto Studio - Xe Mô Tô Cao Cấp</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/studio.png">
+    <style>
+        /* CSS Điều chỉnh bố cục căn giữa */
+        body {
+            background-color: #f4f4f4;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .cart-section h2 {
+            text-align: center;
+            margin: 40px 0 20px 0;
+            color: #333;
+        }
+        .cart-item {
+            display: flex;         
+            align-items: center;
+            max-width: 900px;      
+            margin: 0 auto 15px auto; 
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .cart-item img {
+            width: 120px; 
+            height: auto;
+            margin-right: 20px;
+            border-radius: 5px;
+        }
+        .cart-item .item-info {
+            flex-grow: 1;
+            text-align: left; 
+        }
+        .cart-summary {
+            max-width: 450px;      
+            margin: 40px auto;     
+            padding: 25px;
+            border: 2px solid #b30000;
+            border-radius: 10px;
+            text-align: center;
+            background-color: #fff;
+        }
+        .summary-line {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        .cart-item strong, #cart-total {
+            color: #b30000 !important;
+            font-weight: bold;
+        }
+        .checkout-btn {
+            background-color: #e74c3c;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.2em;
+            width: 100%;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <div class="logo-info">
+            <img src="images/studio.png" alt="Logo Moto Studio" class="logo">
+            <div class="info">
+                <h1>『XE MÔ TÔ CAO CẤP』</h1>
+                <p>Trải nghiệm tốc độ đỉnh cao cùng Moto Studio</p>
+            </div>
+        </div>
+        
+        <nav class="nav-links">
+            <ul>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Sản Phẩm <span class="arrow">▼</span></a>
+                    <ul class="dropdown-content">
+                        <li><a href="index.html#danhSachMoi">Xe Mới Về</a></li>
+                        <li><a href="index.html#danhSachBanChay">Xe Thể Thao</a></li>
+                        <li><a href="index.html#danhSachDeXuat">Xe Phân Khối Lớn</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        <div class="auth-cart"></div>
+    </div>
+</header>
+
+<main class="container">
+    <section class="cart-section">
+        <h2 class="cart-page-title">🛒 Giỏ Hàng Của Bạn</h2>
+        
+        <div class="cart-display-area" id="cart-display-area">
+            </div>
+
+        <div class="cart-summary" id="cart-summary" style="display: none;"> <h3>Tóm Tắt Đơn Hàng</h3>
+            <div class="summary-line">
+                <span>Tạm tính:</span>
+                <span id="subtotal-display">0 VNĐ</span>
+            </div>
+            <div class="summary-line">
+                <span>Phí vận chuyển:</span>
+                <span style="color: green; font-weight: bold;">Miễn phí</span>
+            </div>
+            <div class="summary-line" style="border-top: 1px solid #eee; padding-top: 10px; margin-top: 10px;">
+                <strong>Tổng Cộng:</strong>
+                <strong id="cart-total">0 VNĐ</strong> 
+            </div>
+            
+            <button class="checkout-btn" onclick="processCheckout()">TIẾN HÀNH THANH TOÁN</button>
+            <p style="margin-top: 15px;">
+                <a href="index.html" style="text-decoration: none; color: #666;">← Tiếp tục chọn xe</a>
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-grid">
+        
+<script src="script.js"></script>
+</body>
+</html>

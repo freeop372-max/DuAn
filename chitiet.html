@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">CHI TIẾT XE | MOTO STUDIO</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/studio.png">
+    <style>
+        .product-description-container strong.price-detail {
+            color: var(--glow-red) !important; 
+            font-size: 36px !important; 
+            display: block;
+            margin: 15px 0; 
+            text-align: center;
+            border-bottom: 2px solid var(--gold-tet);
+            padding-bottom: 10px;
+        }
+        .add-to-cart-btn {
+            background: var(--tet-gradient) !important;
+            width: 80%; 
+            margin: 25px auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container header-content">
+        <div class="logo-info">
+            <img src="images/studio.png" alt="Logo Moto Studio" class="logo">
+            <div class="info">
+                <h1>『XE MÔ TÔ CAO CẤP』</h1>
+                <p>Trải nghiệm tốc độ đỉnh cao cùng Moto Studio</p>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn">Sản Phẩm <span class="arrow">▼</span></a>
+                    <ul class="dropdown-content">
+                        <li><a href="index.html#danhSachMoi">Xe Mới Về</a></li>
+                        <li><a href="index.html#danhSachBanChay">Xe Thể Thao</a></li>
+                        <li><a href="index.html#danhSachDeXuat">Xe Phân Khối Lớn</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main class="container">
+    <section class="product-detail-section" id="product-detail-section">
+        <h2 id="product-name" style="color: var(--glow-red);">Tên Xe Mô Tô</h2> 
+        <div class="product-content-wrapper">
+            <div class="product-image-container">
+                <img id="detail-image" src="" alt="Hình ảnh sản phẩm"> 
+            </div>
+            <div class="product-description-container">
+    <strong id="product-price" class="price-detail">0 VNĐ</strong>
+    <p id="product-description"><strong>Mô tả:</strong> Đang cập nhật...</p>
+
+    <div class="quantity-selector-main">
+        <button class="qty-btn" onclick="changeDetailQty(-1)">-</button>
+        <input type="number" id="detail-qty" class="qty-input" value="1" min="1" readonly>
+        <button class="qty-btn" onclick="changeDetailQty(1)">+</button>
+    </div>
+
+    <button id="detail-add-to-cart-btn" class="add-to-cart-btn" onclick="addToCartFromDetail()">
+        Thêm vào Giỏ hàng
+    </button>
+    </div>
+    </section>
+</main>
+<script src="script.js"></script>
+<div id="mini-cart-float" class="mini-cart-float">
+    <div class="mini-cart-header">
+        <span>GIỎ HÀNG CỦA BẠN</span>
+        <span id="close-mini-cart" style="cursor:pointer;">X</span>
+    </div>
+    <div id="mini-cart-items-container"></div>
+    <div class="mini-cart-footer">
+        <p>Tổng cộng: <span id="mini-cart-total">0 VNĐ</span></p>
+        <a href="cart.html" class="checkout-btn-mini">XEM GIỎ & THANH TOÁN</a>
+    </div>
+</div>
+<div id="notification-modal" class="notification-modal">
+    <div class="notification-content">
+        <div class="checkmark-circle">
+            <div class="background"></div>
+            <div class="checkmark draw"></div>
+        </div>
+        <h2 id="notification-title">Thành Công</h2>
+        <p id="notification-message">Sản phẩm đã được thêm vào giỏ hàng.</p>
+    </div>
+</div>
+</body>
+</html>
